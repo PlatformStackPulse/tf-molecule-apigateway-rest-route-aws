@@ -26,7 +26,7 @@ Terraform molecule that creates a complete API Gateway REST route — resource +
 
 ```hcl
 module "route_contact" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-apigateway-rest-route-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-apigateway-rest-route-aws.git?ref=v1.1.1"
 
   context            = module.this.context
   rest_api_id        = module.rest_api.rest_api_id
@@ -40,7 +40,7 @@ module "route_contact" {
 
 # Nested route (child of contact): /contact/{id}
 module "route_contact_id" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-apigateway-rest-route-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-apigateway-rest-route-aws.git?ref=v1.1.1"
 
   context            = module.this.context
   rest_api_id        = module.rest_api.rest_api_id
@@ -70,10 +70,10 @@ module "route_contact_id" {
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_integration"></a> [integration](#module\_integration) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-integration-aws.git | c9eedb8907fc0a47be8292f26ea89166546edae4 |
-| <a name="module_lambda_permission"></a> [lambda\_permission](#module\_lambda\_permission) | git::https://github.com/PlatformStackPulse/tf-atom-lambda-permission-aws.git | f9cb20f9bfbff65fbc58b9f7eacafc418375aef0 |
-| <a name="module_method"></a> [method](#module\_method) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-method-aws.git | 2eeef49f20745d13f75515f1a4c776b60163b6db |
-| <a name="module_resource"></a> [resource](#module\_resource) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-resource-aws.git | 351a91d73d68e5334160cd56ed844267e5c89d67 |
+| <a name="module_integration"></a> [integration](#module\_integration) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-integration-aws.git | v1.1.0 |
+| <a name="module_lambda_permission"></a> [lambda\_permission](#module\_lambda\_permission) | git::https://github.com/PlatformStackPulse/tf-atom-lambda-permission-aws.git | v1.1.0 |
+| <a name="module_method"></a> [method](#module\_method) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-method-aws.git | v1.1.0 |
+| <a name="module_resource"></a> [resource](#module\_resource) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-resource-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
